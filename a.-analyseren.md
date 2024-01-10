@@ -1,5 +1,7 @@
+# Analyseren
 Voor deze sprint werken we met nieuwe opdrachtgevers. Ik ben ingedeeld bij Van Ons. Met andere studenten van de Van Ons groep hebben we met z'n allen een mindmap gemaakt en hierin informatie verzameld ter voorbereiding op de kennismaking en briefing met Van Ons. In de middag zijn we met de Van Ons groep langs geweest voor de briefing. De briefing werd gepresenteerd door Robert, Michel en Sebastiaan van Van Ons met afsluiting nog een rondleiding van het kantoor. Vervolgens hebben we gezamenlijk de belangrijkste gegevens die we nog misten aangevuld vanuit de presentatie/briefing die we hebben gekregen. We hebben de belangrijkste gegevens van de opdracht samengevat en als debriefing opgestuurd om te dubbelchecken of we de opdracht goed hebben begrepen. Hieronder vindt onze de debriefing.
 
+## Debriefing 
 **Van Ons**
 Adres: Weteringschans 106, Amsterdam
 Contactgegevens: Michel Abdad: e-mailadres*, Sebastiaan Bloemendal: e-mailadres*
