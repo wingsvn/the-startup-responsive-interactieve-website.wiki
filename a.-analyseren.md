@@ -2,7 +2,7 @@ Voor deze sprint werken we met nieuwe opdrachtgevers. Ik ben ingedeeld bij Van O
 
 **Van Ons**
 Adres: Weteringschans 106, Amsterdam
-Contactgegevens: Michel Abdad: [michel@van-ons.nl](mailto:michel@van-ons.nl), Sebastiaan Bloemendal: [sebastiaan@van-ons.nl](mailto:sebastiaan@van-ons.nl)
+Contactgegevens: Michel Abdad: e-mailadres*, Sebastiaan Bloemendal: e-mailadres*
 Datum aanvraag: 08 januari 2024
 Datum oplevering: 25 januari 2024
 
