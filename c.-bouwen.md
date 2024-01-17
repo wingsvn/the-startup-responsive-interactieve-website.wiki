@@ -1,1 +1,1 @@
-uheioufr
+Vanuit mijn breakdownschets heb ik een opzet gemaakt in html. Deze bestaat uit een header, een main met secties en een footer. Daarna heb ik met css een statische website gemaakt van mijn ontwerp.
