@@ -1,2 +1,2 @@
-Voor Van Ons is het de bedoeling dat we een digitaal klantenportaal maken. Hiervoor heb ik op internet gezocht naar inspiratie, want ik wist niet zo goed waar ik aan moest denken in eerste instantie. Van hieruit heb ik het volgende geschetst en een breakdown gemaakt.
+Voor Van Ons is het de bedoeling dat we een digitaal klantenportaal maken. Hiervoor heb ik op internet gezocht naar inspiratie, want ik wist niet zo goed waar ik aan moest denken in eerste instantie. Ook heb ik nog eens naar de website van Van Ons gekeken om hun huisstijl te bestuderen. Ik heb een simpel ontwerp gemaakt waar de 5 fases van het project duidelijk te zien zijn in de huisstijl van Van Ons.
 
