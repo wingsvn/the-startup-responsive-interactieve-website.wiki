@@ -4,4 +4,4 @@ Op donderdag 25 januari heb ik met de Van Ons groep een springreview gehad op lo
 * de status van de fases aangeven voor meer helderheid over het proces
 * elke fase een frame of box geven voor een duidelijkere focus 
 
-<img width="1435" alt="image" src="https://github.com/wingsvn/the-startup-responsive-interactieve-website/assets/144009709/0887ce75-d0be-4537-b12a-44825940461f">
+<img width="700" alt="image" src="https://github.com/wingsvn/the-startup-responsive-interactieve-website/assets/144009709/0887ce75-d0be-4537-b12a-44825940461f">
