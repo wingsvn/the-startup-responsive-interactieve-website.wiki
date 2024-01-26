@@ -72,6 +72,12 @@ console.log("click")
 });
 ```
 
+# conventies
+* 2x tab inspring voor 
+* 1 regel white space tussen secties voor ademruimte
+* alt tekst toevoegen bij afbeeldingen
+
+
 
 
 
