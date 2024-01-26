@@ -20,7 +20,7 @@ Ook heb ik een keyboard test gedaan. Hij ging via DOM order door alle interactie
 Alle elementen werden op de juiste volgorde opgelezen met focus ringen om de elementen.
 
 # sprintreview
-Op donderdag 25 januari heb ik met de Van Ons groep een springreview gehad op locatie. We hebben allemaal een voor een onze website gepresenteerd. Ik heb het volgende als feedback meegekregen:
+Op donderdag 25 januari heb ik met de Van Ons groep een sprintreview gehad op locatie. We hebben allemaal een voor een onze website gepresenteerd. Ik heb uitgelegd hoe ik de website heb opgedeeld en wat je verder op de website kan vinden. Ik heb het volgende als feedback meegekregen:
 * goed de huisstijl meegenomen
 * de 2 secties nog duidelijker maken dmv ander kleur gebruik of kader
 * de status van de fases aangeven voor meer helderheid over het proces
