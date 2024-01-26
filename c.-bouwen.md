@@ -62,3 +62,13 @@ console.log("click")
     nav.classList.toggle('active') // hiermee komt de navigatie-links te voorschijn
 });
 ```
+
+Ik heb breakpoints toegevoegd voor een groter beeldscherm dmv @media. Door de list items een display: inline-flex te geven zorg ik ervoor dat de content als kolommen naast elkaar staan.
+
+``` css
+    li.phase {
+        display: inline-flex; /* om de items in kolommen naast elkaar te zetten */
+    }
+```
+
+
