@@ -46,6 +46,15 @@ nav.nav-menu {
  }
 ```
 
+Ik heb breakpoints toegevoegd voor een groter beeldscherm dmv @media. Door de list items een display: inline-flex te geven zorg ik ervoor dat de content als kolommen naast elkaar staan.
+
+``` css
+    li.phase {
+        display: inline-flex; /* om de items in kolommen naast elkaar te zetten */
+    }
+```
+
+# javascript
 Met de js 3-stappenplan zorg ik voor de interactie. 
 ``` js
 //hiermee selecteer ik het elementen waar na een interactie moet plaatsvinden
@@ -63,12 +72,6 @@ console.log("click")
 });
 ```
 
-Ik heb breakpoints toegevoegd voor een groter beeldscherm dmv @media. Door de list items een display: inline-flex te geven zorg ik ervoor dat de content als kolommen naast elkaar staan.
 
-``` css
-    li.phase {
-        display: inline-flex; /* om de items in kolommen naast elkaar te zetten */
-    }
-```
 
 
