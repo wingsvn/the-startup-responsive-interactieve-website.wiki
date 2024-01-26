@@ -55,7 +55,7 @@ Ik heb breakpoints toegevoegd voor een groter beeldscherm dmv @media. Door de li
 ```
 
 # javascript
-Met de js 3-stappenplan zorg ik voor de interactie. 
+Met de js 3-stappenplan zorg ik voor de interactie van het menu. 
 ``` js
 //hiermee selecteer ik het elementen waar na een interactie moet plaatsvinden
 const hamburger = document.querySelector('.hamburger');
